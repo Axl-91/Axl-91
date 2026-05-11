@@ -17,7 +17,7 @@
 
 <div align="center">
 	<a href="https://skillicons.dev">
-	  <img src="https://skillicons.dev/icons?i=elixir,rust,c,cpp,typescript,ruby,php,go,py,haskell,java,nim,vlang&perline=13" />
+	  <img src="https://skillicons.dev/icons?i=elixir,rust,c,cpp,typescript,ruby,php,go,py,haskell,java,zig,nim&perline=13" />
 	</a>
 	<a href="https://skillicons.dev">
 	  <img src="https://skillicons.dev/icons?i=nest,nuxt,next,rails,laravel,postgres,redis,docker,linux&perline=9" />
