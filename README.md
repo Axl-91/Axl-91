@@ -66,6 +66,6 @@
 ---
 <p align="center">
 	<a href="https://tinyurl.com/yrz67u5j">
-		<img width="40%" alt="Axl" src="https://github.com/axl-91/axl-91/blob/main/assets/Axl.png" />
+		<img width="40%" alt="Axl" src="https://github.com/Axl-91/Axl-91/blob/main/assets/Axl.png" />
 	</a>
 </p>
