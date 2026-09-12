@@ -51,6 +51,16 @@
 		src=https://github-readme-stats-eta-eight-12.vercel.app/api/top-langs/?username=Axl-91&langs_count=10&layout=compact&card_width=495&theme=tokyonight&hide=html,css,blade&count_private=true
 	/>
    </a>
+
+  </br>
+  </br>
+
+   <a href="https://github.com/ryo-ma/github-profile-trophy">
+		<img 
+			align="center"
+			src="https://trophygithubreadmelang.cybee.dpdns.org/?username=Axl-91&theme=aura&rank=-C&column=6"
+		/>
+	</a>
 </p>
 
 <p align="center">
