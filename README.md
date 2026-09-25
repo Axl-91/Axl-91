@@ -58,7 +58,7 @@
    <a href="https://github.com/ryo-ma/github-profile-trophy">
 		<img 
 			align="center"
-			src="https://trophygithubreadmelang.cybee.dpdns.org/?username=Axl-91&theme=aura&rank=-C&column=6"
+			src="https://trophygithubreadmelang.cybee.dpdns.org/?username=Axl-91&theme=darkhub&rank=-B,-C&column=6"
 		/>
 	</a>
 </p>
